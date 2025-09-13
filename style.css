@@ -1,0 +1,22 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Arial', sans-serif;
+}
+
+.container {
+    max-width: 800px;
+}
+
+#result {
+    background-color: #e9ecef;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+#sentiment {
+    font-weight: bold;
+}
+
+#recommendation {
+    font-style: italic;
+}
